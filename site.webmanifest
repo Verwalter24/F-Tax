@@ -1,0 +1,13 @@
+{
+  "name": "F-Tax Steuerberatung",
+  "short_name": "F-Tax",
+  "lang": "de-AT",
+  "start_url": "./index.html",
+  "display": "browser",
+  "background_color": "#f6f5f2",
+  "theme_color": "#f6f5f2",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

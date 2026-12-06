@@ -1,0 +1,10 @@
+
+/* F-Tax Feinschliff: Lesbarkeit, Fokus und Bedienbarkeit */
+:where(p, li) { text-wrap: pretty; }
+:where(p) { line-height: 1.72; }
+:where(a, button, summary, input, select, textarea):focus-visible { outline: 3px solid #b88b45; outline-offset: 4px; border-radius: 3px; }
+:where(a, button, summary) { -webkit-tap-highlight-color: transparent; }
+:where(.ft-btn, .ft-nav a, .ft-mobile-menu a, .ft-link) { min-height: 44px; }
+:where(.ft-card, .ft-faq, .ft-steps) { scroll-margin-top: 6rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+@media (max-width: 640px) { .ft-hero__actions { align-items: stretch; } .ft-hero__actions .ft-btn { width: 100%; } }
