@@ -3,7 +3,9 @@
   "trailingSlash": true,
   "redirects": [
     { "source": "/faq", "destination": "/", "permanent": true },
-    { "source": "/faq/:path*", "destination": "/", "permanent": true }
+    { "source": "/faq/:path*", "destination": "/", "permanent": true },
+    { "source": "/kosten", "destination": "/", "permanent": true },
+    { "source": "/kosten/:path*", "destination": "/", "permanent": true }
   ],
   "headers": [
     {
